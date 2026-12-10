@@ -47,7 +47,7 @@ This project focuses on analyzing e-commerce sales data using SQL. It explores c
 - Build an interactive Power BI dashboard.
 
 ## Author
-Data Science Student
+Pranjali Channe
 
 ## Project Status
 Completed – Basic to Intermediate SQL Analysis.
